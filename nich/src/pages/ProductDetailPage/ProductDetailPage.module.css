@@ -1,0 +1,377 @@
+.productDetailPage {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: #4CAF50;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 12px 0;
+  margin-bottom: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+  border-radius: 6px;
+  padding-right: 16px;
+}
+
+.backButton:hover {
+  color: #388E3C;
+  background: rgba(76, 175, 80, 0.1);
+  padding-right: 24px;
+}
+
+.productContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e8f5e9;
+}
+
+/* Изображение */
+.imageSection {
+  position: relative;
+}
+
+.mainImage {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f8fff8 0%, #f0f9f0 100%);
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  border: 2px solid #e8f5e9;
+}
+
+.mainImage img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s;
+}
+
+.mainImage:hover img {
+  transform: scale(1.05);
+}
+
+.discountBadge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+/* Информация */
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a3c1a;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.priceSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 0;
+  border-top: 2px solid #e8f5e9;
+  border-bottom: 2px solid #e8f5e9;
+}
+
+.currentPrice {
+  font-size: 42px;
+  font-weight: 800;
+  color: #4CAF50;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.originalPrice {
+  font-size: 28px;
+  color: #95a5a6;
+  text-decoration: line-through;
+}
+
+.discountTag {
+  background: #ffeb3b;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.description {
+  padding: 20px 0;
+}
+
+.description h3 {
+  font-size: 22px;
+  color: #2c3e50;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.description p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #546e7a;
+  margin: 0;
+}
+
+/* Действия */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 30px;
+  background: #f9fff9;
+  border-radius: 12px;
+  border: 2px solid #e8f5e9;
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.quantityLabel {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.quantitySelector {
+  display: flex;
+  align-items: center;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.quantityBtn {
+  width: 50px;
+  height: 50px;
+  background: white;
+  border: none;
+  font-size: 24px;
+  color: #4CAF50;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantityBtn:hover:not(:disabled) {
+  background: #e8f5e9;
+}
+
+.quantityBtn:disabled {
+  color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.quantityValue {
+  width: 80px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.addToCartBtn {
+  height: 60px;
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.addToCartBtn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.addToCartBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.addToCartBtn.adding {
+  background: linear-gradient(135deg, #81c784 0%, #66bb6a 100%);
+}
+
+/* Детали */
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  background: #f9fff9;
+  border-radius: 12px;
+  border: 2px solid #e8f5e9;
+  margin-top: 20px;
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detailLabel {
+  font-size: 14px;
+  color: #7f8c8d;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.detailValue {
+  font-size: 18px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Загрузка */
+.loading, .notFound {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  gap: 20px;
+}
+
+.loading h2, .notFound h2 {
+  font-size: 24px;
+  color: #546e7a;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #e8f5e9;
+  border-top: 5px solid #4CAF50;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.spinnerSmall {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top: 3px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Адаптивность */
+@media (max-width: 1100px) {
+  .productContainer {
+    gap: 40px;
+    padding: 30px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .currentPrice {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .productContainer {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .mainImage {
+    height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .productDetailPage {
+    padding: 15px;
+  }
+  
+  .productContainer {
+    padding: 20px;
+    gap: 30px;
+  }
+  
+  .title {
+    font-size: 28px;
+  }
+  
+  .currentPrice {
+    font-size: 32px;
+  }
+  
+  .priceSection {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .actions {
+    padding: 20px;
+  }
+  
+  .quantityControl {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .detailsGrid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}

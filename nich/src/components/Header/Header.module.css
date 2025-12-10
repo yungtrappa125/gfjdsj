@@ -1,0 +1,151 @@
+.header {
+  background-color: white;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 10px 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sideImage {
+  flex: 0 0 auto;
+}
+
+.sideImage img {
+  width: 70px;
+  height: 70px;
+  transition: transform 0.3s ease;
+}
+
+.sideImage img:hover {
+  transform: scale(1.05);
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 20px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  position: relative;
+  font-family: 'Montserrat', sans-serif;
+  overflow: hidden;
+}
+
+.navLink:hover {
+  color: #339933;
+  background-color: rgba(0, 151, 13, 0.219);
+}
+
+.navLink:active {
+  animation: clickAnimation 0.3s ease;
+}
+
+@keyframes clickAnimation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+.navLink.active {
+  color: #339933 !important;
+  font-weight: 600 !important;
+}
+
+
+.navLink.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #339933;
+  border-radius: 2px 2px 0 0;
+  animation: underlineSlide 0.3s ease-out;
+}
+
+@keyframes underlineSlide {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+.cartContainer {
+  flex: 0 0 auto;
+  text-decoration: none;
+  position: relative;
+}
+
+.cartIconWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartImage {
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.cartContainer:hover .cartImage {
+  transform: scale(1.1);
+}
+
+.cartCount {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ff4444;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  border: 2px solid white;
+}
+
+.cartContainer.active .cartImage {
+  filter: brightness(0.9);
+  transform: scale(1.05);
+}

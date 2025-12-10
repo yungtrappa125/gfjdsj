@@ -1,0 +1,329 @@
+.productsPage {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Заголовок */
+.pageHeader {
+  margin-bottom: 30px;
+}
+
+.pageTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* Фильтры */
+.filtersSection {
+  display: flex;
+  gap: 30px;
+  padding: 20px 0;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filterTitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.priceInputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceInput {
+  width: 80px;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.priceInput:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.priceDash {
+  color: #666;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkboxLabel {
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.sortSelect {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  background: white;
+}
+
+.sortSelect:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+/* Товары */
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+/* Карточка товара (если используется ProductCard компонент) */
+.productCard {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+.image {
+  position: relative;
+  height: 200px;
+  background: #f5f5f5;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discount {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #4CAF50;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.info {
+  padding: 15px;
+}
+
+.info h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.3;
+  height: 36px;
+  overflow: hidden;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.newPrice {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+}
+
+.oldPrice {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.regularPrice {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+}
+
+.addToCart {
+  width: 100%;
+  padding: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.addToCart:hover {
+  background: #388E3C;
+}
+
+/* Контакты */
+.contactsSection {
+  background: #f8f8f8;
+  padding: 40px;
+  border-radius: 8px;
+  margin-top: 40px;
+}
+
+.contactsWrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contactsTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 30px;
+}
+
+.contactsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.contactsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contactBlock {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.contactLabel {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.contactValue {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  line-height: 1.3;
+}
+
+.socialsContainer {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.socialIconImg {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+}
+
+.mapContainer {
+  height: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.mapImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Состояния */
+.loading, .error {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 16px;
+  color: #666;
+}
+
+.error {
+  color: #f00;
+}
+
+.noProducts {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.noProducts h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.noProducts p {
+  color: #666;
+}
+
+/* Адаптивность */
+@media (max-width: 1100px) {
+  .productsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .filtersSection {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .contactsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .productsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .contactsSection {
+    padding: 20px;
+  }
+}
